@@ -1,0 +1,6 @@
+[
+  { "title": "Reinforcement learning", "description": "Investigating adaptive decision-making, including scheduling, relational reasoning, and robust learning.", "image": "images/robotics.jpg", "imageAlt": "Robot hand holding medical heart hologram for healthcare AI" },
+  { "title": "Multimodal AI", "description": "Bringing together clinical text, imaging, and structured data to develop patient-centered insights.", "image": "images/graphs.jpg", "imageAlt": "Network of medical data with hexagonal connections representing multimodal AI" },
+  { "title": "Computer vision", "description": "Combining image processing and machine learning to study medical images.", "image": "images/computer_vision.jpg", "imageAlt": "Digital eye with binary code and network patterns for computer vision" },
+  { "title": "Natural language processing", "description": "Using clinical text and language models to support research and healthcare workflows.", "image": "images/nlp.jpg", "imageAlt": "Natural language processing visualization" }
+]
